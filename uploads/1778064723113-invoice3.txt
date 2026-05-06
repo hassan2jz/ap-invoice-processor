@@ -1,0 +1,15 @@
+INVOICE
+
+Vendor: Suspicious Vendor
+Invoice Number: INV-5003
+Invoice Date: 2026-05-03
+PO Number: PO-9999
+
+Line Items:
+- Unknown Items x1 @ $4999.00 = $4999.00
+
+Subtotal: $4999.00
+Tax: $0.00
+Total Amount Due: $4999.00
+
+Payment Due: 2026-05-31

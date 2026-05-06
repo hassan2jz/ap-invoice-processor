@@ -1,0 +1,25 @@
+{
+  "purchase_orders": [
+    {
+      "po_number": "PO-1001",
+      "vendor": "Acme Supplies",
+      "amount": 1500,
+      "date": "2026-04-01",
+      "status": "open"
+    },
+    {
+      "po_number": "PO-1002",
+      "vendor": "Tech World",
+      "amount": 3200,
+      "date": "2026-04-10",
+      "status": "open"
+    },
+    {
+      "po_number": "PO-1003",
+      "vendor": "Office Mart",
+      "amount": 850,
+      "date": "2026-04-15",
+      "status": "open"
+    }
+  ]
+}

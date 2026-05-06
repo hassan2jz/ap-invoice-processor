@@ -1,0 +1,16 @@
+INVOICE
+
+Vendor: Acme Supplies
+Invoice Number: INV-5001
+Invoice Date: 2026-05-01
+PO Number: PO-1001
+
+Line Items:
+- Office Chairs x5 @ $200 each = $1000.00
+- Desk Lamps x10 @ $50 each = $500.00
+
+Subtotal: $1500.00
+Tax: $0.00
+Total Amount Due: $1500.00
+
+Payment Due: 2026-05-31

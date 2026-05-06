@@ -1,0 +1,16 @@
+INVOICE
+
+Vendor: Tech World
+Invoice Number: INV-5002
+Invoice Date: 2026-05-02
+PO Number: PO-1002
+
+Line Items:
+- Laptop x2 @ $1200 each = $2400.00
+- Mouse x8 @ $100 each = $800.00
+
+Subtotal: $3200.00
+Tax: $0.00
+Total Amount Due: $3200.00
+
+Payment Due: 2026-05-31

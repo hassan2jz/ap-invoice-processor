@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1778064728502,
+    "processed_at": "2026-05-06T10:52:08.502Z",
+    "file_name": "invoice3.txt",
+    "vendor": "Suspicious Vendor",
+    "invoice_number": "INV-5003",
+    "total_amount": 4999,
+    "status": "needs_review",
+    "flag": "PO number not found in system",
+    "confidence_score": 0.95,
+    "confidence_note": "All fields clearly present and readable. Minor deduction due to vague item description 'Unknown Items' and future-dated invoice (2026) which may indicate test/sample data.",
+    "netsuite_record": {
+      "record_type": "vendorbill",
+      "vendor": "Suspicious Vendor",
+      "invoice_number": "INV-5003",
+      "invoice_date": "2026-05-03",
+      "due_date": "2026-05-31",
+      "po_number": "PO-9999",
+      "line_items": [
+        {
+          "description": "Unknown Items",
+          "quantity": 1,
+          "unit_price": 4999,
+          "total": 4999
+        }
+      ],
+      "total_amount": 4999,
+      "status": "needs_review",
+      "flag": "PO number not found in system"
+    }
+  },
+  {
+    "id": 1778064708735,
+    "processed_at": "2026-05-06T10:51:48.735Z",
+    "file_name": "invoice2.txt",
+    "vendor": "Tech World",
+    "invoice_number": "INV-5002",
+    "total_amount": 3200,
+    "status": "ready_to_post",
+    "flag": null,
+    "confidence_score": 1,
+    "confidence_note": "All fields were clearly present and readable in the invoice text",
+    "netsuite_record": {
+      "record_type": "vendorbill",
+      "vendor": "Tech World",
+      "invoice_number": "INV-5002",
+      "invoice_date": "2026-05-02",
+      "due_date": "2026-05-31",
+      "po_number": "PO-1002",
+      "line_items": [
+        {
+          "description": "Laptop",
+          "quantity": 2,
+          "unit_price": 1200,
+          "total": 2400
+        },
+        {
+          "description": "Mouse",
+          "quantity": 8,
+          "unit_price": 100,
+          "total": 800
+        }
+      ],
+      "total_amount": 3200,
+      "status": "ready_to_post",
+      "flag": null
+    }
+  },
+  {
+    "id": 1778064674297,
+    "processed_at": "2026-05-06T10:51:14.297Z",
+    "file_name": "invoice1.txt",
+    "vendor": "Acme Supplies",
+    "invoice_number": "INV-5001",
+    "total_amount": 1500,
+    "status": "ready_to_post",
+    "flag": null,
+    "confidence_score": 1,
+    "confidence_note": "All fields were clearly present and readable with no ambiguity or missing information.",
+    "netsuite_record": {
+      "record_type": "vendorbill",
+      "vendor": "Acme Supplies",
+      "invoice_number": "INV-5001",
+      "invoice_date": "2026-05-01",
+      "due_date": "2026-05-31",
+      "po_number": "PO-1001",
+      "line_items": [
+        {
+          "description": "Office Chairs",
+          "quantity": 5,
+          "unit_price": 200,
+          "total": 1000
+        },
+        {
+          "description": "Desk Lamps",
+          "quantity": 10,
+          "unit_price": 50,
+          "total": 500
+        }
+      ],
+      "total_amount": 1500,
+      "status": "ready_to_post",
+      "flag": null
+    }
+  }
+]
